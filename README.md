@@ -6,10 +6,12 @@
 
 ```
 skill-weather/
-├── SKILL.md          # 技能定义文件（Markdown 格式）
+├── skill.yaml        # 技能定义文件（平台自动解析，必填）
 ├── README.md         # 项目说明
-└── .gitignore
+└── SKILL.md          # 补充文档（非平台必填）
 ```
+
+> **注意**：Git 导入模式由后端自动解析 `skill.yaml`，`SKILL.md` 仅作为补充说明。
 
 ## 技能信息
 
